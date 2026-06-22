@@ -1,0 +1,22 @@
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+npm install 
+
+npm run dev
+
+npm run 
+
+npm -v 
+
+    id: 3,
+    name: 'Marko Aleksic',
+    email: 'marko@plannercraft.com',
+    password: 'marko123',
+  },
+
+
+npm verzija 11.13.0
+node verzija 24.16.0
+
+
+
